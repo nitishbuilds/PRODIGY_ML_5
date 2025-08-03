@@ -1,0 +1,9 @@
+Dataset Source:
+https://www.kaggle.com/dansbecker/food-101
+
+This project uses the Food-101 dataset, which consists of 101,000 images across 101 food categories.
+
+Due to its size (~10 GB), the dataset is not included in this repository.
+Please download it manually from the Kaggle link above before running the notebook.
+
+Place the extracted 'food-101' folder in your working directory as expected by the script.
